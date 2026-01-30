@@ -1,0 +1,1 @@
+# Multilingual STT (Whisper stub)
